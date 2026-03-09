@@ -1,9 +1,3 @@
-# # Open - To open a file
-# # Note: I removed the extra double quotes inside the string
-# p = open(r"C:\Users\manis\Pictures\1000_F_1635191205_QNpEKZuoyEt0I7vSSQzBg7sCXHvYQ2iW.jpg")
-# print(p.read())
-# # p.close() # Always close your files!
-
 #Project 1- File handling 
 from pathlib import Path
 import os
